@@ -1099,7 +1099,20 @@
 #cv-export-stage .cv-pdf-export .cv-photo-wrap{display:none!important}
 #cv-export-stage .cv-pdf-export .cv-block p,#cv-export-stage .cv-pdf-export .cv-block li{font-size:.76rem!important;line-height:1.52!important}
 #cv-export-stage .cv-pdf-export .cv-statement p{font-size:.88rem!important;line-height:1.55!important}
-</style></head>
+</style><style>
+@media(max-width:400px){
+ .header-inner{gap:6px}
+ .header-socials{gap:0}
+ .icon-link{width:clamp(29px,9.1vw,35px)}
+ .brand{gap:5px;font-size:.87rem}
+}
+@media(max-width:345px){.brand-mark{display:none}}
+.hero h1{text-wrap:balance}
+.project-group{margin:40px 0 20px;color:var(--accent)}
+.skills .skill-title{flex-basis:100%;margin:12px 0 2px}
+.cv-paper .cv-item-meta{color:#506247!important}
+</style>
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header" id="site-header">
@@ -1115,7 +1128,7 @@
 <a data-section="cv" href="#cv">CV</a>
 </nav>
 <div aria-label="Social links" class="header-socials">
-<a aria-label="Chat with Aliyu Usman on WhatsApp" class="icon-link" href="https://wa.me/+2349061677114" rel="noopener noreferrer" target="_blank">
+<a aria-label="Chat with Aliyu Usman on WhatsApp" class="icon-link" href="https://wa.me/2349061677114" rel="noopener noreferrer" target="_blank">
 <svg aria-hidden="true" viewbox="0 0 24 24">
 <path d="M20 11.5a8 8 0 0 1-11.9 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"></path>
 <path d="M9 8.5c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.6.7c.7 1.2 1.5 2 2.7 2.6l.7-.6c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.5.3-1.2.4-1.9.2-2.2-.6-4.7-3.1-5.3-5.3-.2-.7-.1-1.4.2-1.9Z"></path>
@@ -1159,16 +1172,14 @@
             Fullstack Web &amp; Mobile Developer · Computer Science Graduate
           </p>
 <h1 id="hero-title">
-            I build for the
-            <span class="outline">web and mobile.</span>
+            I build fullstack
+            <span class="outline">web and mobile&nbsp;apps.</span>
 </h1>
 </div>
 <div class="hero-bottom">
 <div>
 <p class="hero-copy">
-<strong>I build fullstack web and mobile apps.</strong>
-              I use React for web interfaces, React Native and Expo for mobile apps, and Cloudflare Workers and D1 for backend services and databases.
-            </p>
+<strong>I'm Aliyu Usman.</strong> I build React interfaces, Android apps with React Native and Expo, and the APIs and databases behind them. My projects range from real-time voice calls to automated sales reports.</p>
 <div class="hero-actions" style="margin-top: 24px;">
 <a class="button primary" href="#Projects">
                 See my Projects
@@ -1196,10 +1207,10 @@
 <div>
 <h2 class="section-title" id="work-title">Projects</h2>
 <p class="section-intro">
-          A project shelf for things I've built. More will live here over time.
-        </p>
+          Selected work across web, mobile and interactive 3D.</p>
 </div>
 </div>
+<h3 class="detail-label project-group">Featured projects</h3>
 <!-- Project 001 -->
 <article class="project reveal" id="tidderly">
 <div class="project-visual">
@@ -1217,8 +1228,8 @@
 <span class="project-status">Live · Web &amp; Android</span>
 </div>
 <div>
-<h3 class="project-name">Tidderly</h3>
-<p class="project-blurb">A community platform for discovering groups, sharing posts, and joining discussions. Members can create public profiles and suggest new communities, which launch automatically after 10 distinct upvotes. Mingle connects people for one-to-one, audio-only conversations.</p>
+<h4 class="project-name">Tidderly</h4>
+<p class="project-blurb">I built Tidderly for web and Android so members can propose communities, share posts and talk one to one. A community opens automatically when 10 different members vote for it. I used WebRTC for Mingle audio calls and Cloudflare Workers, D1 and Durable Objects for the backend.</p>
 </div>
 <div class="project-details"><div><span class="detail-label">Technology stack</span><div class="stack"><span>JavaScript</span><span>Vercel</span><span>Cloudflare Workers</span><span>Cloudflare D1</span><span>Durable Objects</span><span>WebRTC</span></div></div>
 <div>
@@ -1260,12 +1271,9 @@
 <span class="project-status">Completed · Android</span>
 </div>
 <div>
-<h3 class="project-name">Dara Duniya Telecom</h3>
+<h4 class="project-name">Dara Duniya Telecom</h4>
 <p class="project-blurb">
-            An Android staff app for recording SIM sales, registrations, swaps,
-            POS transactions and expenses. It automatically brings the activity
-            together into daily and weekly reports for the business.
-          </p>
+            I built an Android app that lets staff record SIM sales, registrations, swaps, POS transactions and expenses in one place. The app turns those entries into daily and weekly reports, so staff can review totals without adding them up by hand.</p>
 </div>
 <div class="project-details"><div><span class="detail-label">Technology stack</span><div class="stack"><span>React Native</span><span>Expo</span><span>JavaScript</span><span>TypeScript</span><span>Cloudflare Workers</span><span>Cloudflare D1</span></div></div>
 <div><span class="detail-label">Development</span><div class="stack"><span>Fullstack Mobile App Development</span></div></div>
@@ -1288,8 +1296,8 @@
 <div>
 <span class="detail-label"> </span>
 <div class="project-links">
-<a aria-label="View Dara Duniya Telecom app page" class="text-link" href="https://dara-telecom.vercel.app/" rel="noopener noreferrer" target="_blank">
-                Website
+<a aria-label="View Dara Duniya Telecom app demo" class="text-link" href="https://dara-telecom.vercel.app/" rel="noopener noreferrer" target="_blank">
+                View App Demo
                 <svg aria-hidden="true" viewbox="0 0 24 24">
 <path d="M5 19 19 5"></path>
 <path d="M9 5h10v10"></path>
@@ -1317,12 +1325,9 @@
 <span>2026</span>
 </div>
 <div>
-<h3 class="project-name">MARSHOUT</h3>
+<h4 class="project-name">MARSHOUT</h4>
 <p class="project-blurb">
-            A GTA-inspired interactive trip where you can design pickup flyers,
-            customize planes and rockets, pick up your homies, fly to a new city,
-            or take the crew all the way to Mars.
-          </p>
+            I built a 3D flight game where players design pickup flyers, customize aircraft and fly their crew to another city or Mars. I used React Three Fiber to render the world, Zustand to manage game state and Unlayer for the flyer editor.</p>
 </div>
 <div class="project-details">
 <div>
@@ -1359,6 +1364,7 @@
 </div>
 </div>
 </article>
+<h3 class="detail-label project-group">Additional projects</h3>
 <!-- Project 004 -->
 <article class="project reveal">
 <div class="project-visual">
@@ -1375,7 +1381,7 @@
 </span> <span>2026</span>
 </div>
 <div>
-<h3 class="project-name">VoteNaija Help Center</h3>
+<h4 class="project-name">VoteNaija Help Center</h4>
 <p class="project-blurb">
             Designed and built a WordPress-powered help center supporting VoteNaija organizers and voters.
           </p>
@@ -1419,7 +1425,7 @@
 </span> <span>2026</span>
 </div>
 <div>
-<h3 class="project-name">Motion Watch</h3>
+<h4 class="project-name">Motion Watch</h4>
 <p class="project-blurb">
             A browser-based camera tool that detects motion in real time,
             turning your device camera into a simple motion detection system.
@@ -1444,7 +1450,7 @@
 <path d="M9 5h10v10"></path>
 </svg>
 </a>
-<a aria-label="View Motion Watch source code" class="text-link" href="https://github.com/itzhaydar/js-ai-projects/motion.html" rel="noopener noreferrer" target="_blank">
+<a aria-label="View Motion Watch source code" class="text-link" href="https://github.com/itzhaydar/js-ai-projects/blob/master/motion.html" rel="noopener noreferrer" target="_blank">
                 Code
                 <svg aria-hidden="true" viewbox="0 0 24 24">
 <path d="m9 18-6-6 6-6"></path>
@@ -1472,7 +1478,7 @@
 </span> <span>2026</span>
 </div>
 <div>
-<h3 class="project-name">On-Device-OCR-PDF</h3>
+<h4 class="project-name">On-Device-OCR-PDF</h4>
 <p class="project-blurb">
             Photograph or scan a printed page and turn it into a searchable
             PDF. Everything happens right here in your browser.
@@ -1528,36 +1534,26 @@
 </p>
 <div class="about-copy reveal" style="margin-top: 34px;">
 <p>
-                I'm a Computer Science graduate and Fullstack Web &amp; Mobile Developer who enjoys building useful websites and applications from scratch.
-              </p>
-<p>
-                I work mostly with the web, and I'm comfortable moving between the frontend, backend, and database. I also build cross-platform mobile apps with React Native and Expo.
-              </p>
-<p>
-                For Tidderly, I built real-time audio calls with WebRTC. For Dara Duniya Telecom, I built an Android app that turns daily transactions into sales and expense reports.
-              </p>
+                I graduated from Sule Lamido University with a degree in Computer Science and was named Best Graduating Student in the Faculty of Computing.</p>
+<p>I work across the stack, from responsive interfaces and mobile screens to authentication, APIs and databases. I also have five years of WordPress experience, including building the VoteNaija Help Center.</p>
 </div>
 <div aria-label="Technologies and development skills" class="skills reveal" style="margin-top: 30px;">
-<span class="skill">HTML</span>
-<span class="skill">CSS</span>
-<span class="skill">JavaScript</span>
-<span class="skill">Python</span>
-<span class="skill">PHP</span>
-<span class="skill">SQL</span>
-<span class="skill">React</span>
-<span class="skill">React Native</span>
-<span class="skill">Expo</span>
-<span class="skill">Node.js</span><span class="skill">Cloudflare Workers</span><span class="skill">Cloudflare D1</span>
-<span class="skill">WordPress</span>
-<span class="skill">MySQL</span>
-<span class="skill">Git</span>
-<span class="skill">Responsive Design</span>
-<span class="skill">Custom-coded Web Development</span>
-<span class="skill">WordPress Development</span>
-<span class="skill">Theme Customization</span>
-<span class="skill">Plugin Configuration</span>
-<span class="skill">Elementor Page Design</span>
-<span class="skill">AI-assisted Development</span>
+<span class="detail-label skill-title">Languages &amp; markup</span>
+<span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">TypeScript</span><span class="skill">PHP</span><span class="skill">Python</span><span class="skill">SQL</span>
+<span class="detail-label skill-title">Frontend</span>
+<span class="skill">React</span><span class="skill">Next.js</span><span class="skill">Vite</span><span class="skill">Tailwind CSS</span><span class="skill">Bootstrap</span><span class="skill">Three.js</span><span class="skill">React Three Fiber</span><span class="skill">Zustand</span>
+<span class="detail-label skill-title">Mobile</span>
+<span class="skill">React Native</span><span class="skill">Expo</span><span class="skill">Expo Go</span><span class="skill">EAS</span><span class="skill">Expo SecureStore</span>
+<span class="detail-label skill-title">Backend &amp; APIs</span>
+<span class="skill">Node.js</span><span class="skill">Express.js</span><span class="skill">NestJS</span><span class="skill">REST APIs</span><span class="skill">GraphQL</span><span class="skill">authentication and authorization</span>
+<span class="detail-label skill-title">Real-time</span>
+<span class="skill">WebSockets</span><span class="skill">WebRTC</span><span class="skill">Durable Objects</span>
+<span class="detail-label skill-title">Databases &amp; storage</span>
+<span class="skill">MySQL</span><span class="skill">PostgreSQL</span><span class="skill">SQLite</span><span class="skill">MongoDB</span><span class="skill">Firebase</span><span class="skill">Supabase</span><span class="skill">Cloudflare D1</span><span class="skill">Cloudflare KV</span>
+<span class="detail-label skill-title">WordPress</span>
+<span class="skill">Elementor</span><span class="skill">theme customization</span><span class="skill">plugin configuration</span>
+<span class="detail-label skill-title">Tools &amp; deployment</span>
+<span class="skill">Git</span><span class="skill">GitHub</span><span class="skill">Cloudflare Workers</span><span class="skill">Vercel</span><span class="skill">Docker</span><span class="skill">AWS</span>
 </div>
 </div>
 <div class="about-side reveal">
@@ -1690,21 +1686,28 @@
 
 </div>
 <div class="cv-contact">
-<span>aliyuusman4109@gmail.com</span>
-<span>+234 906 167 7114</span>
-<span>Age: 25</span>
-<a href="https://x.com/itzhaydar" rel="noopener noreferrer" target="_blank">x.com/itzhaydar</a>
-<a href="https://linkedin.com/in/itzhaydar" rel="noopener noreferrer" target="_blank">linkedin.com/in/itzhaydar</a>
-</div>
-<div class="cv-statement"><p>Fullstack Web &amp; Mobile Developer with 5 years of experience building WordPress websites and custom web applications. I build responsive interfaces, backend services, and databases for web apps, and cross-platform mobile apps with React Native and Expo.</p></div>
+<a href="mailto:aliyuusman4109@gmail.com">aliyuusman4109@gmail.com</a>
+<a href="tel:+2349061677114">+234 906 167 7114</a>
+<a href="https://haydar.vercel.app/">haydar.vercel.app</a>
+<a href="https://github.com/itzhaydar">github.com/itzhaydar</a>
+<a href="https://linkedin.com/in/itzhaydar">linkedin.com/in/itzhaydar</a>
+<a href="https://x.com/itzhaydar">x.com/itzhaydar</a></div>
+<div class="cv-statement"><p>Fullstack web and mobile developer building web and Android applications, from responsive interfaces to backend APIs, authentication, databases and cloud deployment. Experienced with React, React Native, Expo and Cloudflare, with five years in WordPress development.</p></div>
 <div class="cv-paper-grid">
-<div><div class="cv-block cv-experience"><h4>01 / Experience</h4><div class="cv-item"><p class="cv-item-title">WordPress Development</p><p class="cv-item-meta">5 years of experience</p><p>Built responsive WordPress websites by customizing themes, configuring plugins, and designing pages with Elementor.</p><p class="cv-clients"><strong>Worked with</strong> VoteNaija</p></div></div>
-<div class="cv-block"><h4>02 / Selected Projects</h4>
-<div class="cv-item"><p class="cv-item-title">Tidderly</p><p class="cv-item-meta">Fullstack Web and Mobile Development · Live on web and Android</p><p>A community platform with posts, public profiles, community creation by vote, and one-to-one audio calls through Mingle. Available on the web and as a direct Android APK download.</p><p><strong>Stack: </strong>JavaScript, Vercel, Cloudflare Workers, D1, Durable Objects, and WebRTC.</p><p><a href="https://tidderly.vercel.app/" rel="noopener noreferrer" target="_blank">Landing page ↗</a></p></div>
-<div class="cv-item"><p class="cv-item-title">Dara Duniya Telecom</p><p class="cv-item-meta">Fullstack Mobile App Development · Completed for Android</p><p>An Android staff app for tracking SIM sales, registrations, swaps, POS transactions and expenses, with daily and weekly reports.</p><p><strong>Stack: </strong>React Native, Expo, JavaScript, TypeScript, Cloudflare Workers, Cloudflare D1.</p><p><a href="https://dara-telecom.vercel.app/" rel="noopener noreferrer" target="_blank">View project ↗</a></p></div>
-<div class="cv-item"><p class="cv-item-title">VoteNaija Help Center</p><p class="cv-item-meta">Fullstack WordPress Development</p><p>Designed and built the WordPress help center supporting organisers and voters.</p><p><strong>Stack: </strong>WordPress, Elementor, HTML, CSS.</p><p><a href="https://votenaija.com.ng/" rel="noopener noreferrer" target="_blank">View live project ↗</a></p></div>
+<div><div class="cv-block"><h4>01 / Project experience</h4>
+<div class="cv-stack-group"><strong>Fullstack web development · Tidderly</strong><p>Built community voting and real-time audio calls for a platform available on the web and Android.</p></div>
+<div class="cv-stack-group"><strong>Mobile development · Dara Duniya Telecom</strong><p>Developed an Android workflow for staff to record transactions and generate business reports.</p></div>
+<div class="cv-stack-group"><strong>WordPress development · 5 years</strong><p>Customized themes, configured plugins and built responsive pages with Elementor. Worked with VoteNaija.</p></div>
 </div>
-<div class="cv-block"><h4>03 / Development Focus</h4><p>Fullstack web and mobile development, WordPress development, responsive interfaces, backend functionality, and database-backed applications.</p></div>
+<div class="cv-block"><h4>02 / Selected projects</h4>
+<div class="cv-item"><p class="cv-item-title">Tidderly</p><p class="cv-item-meta">Live on web and Android</p><p>Communities launch after 10 distinct votes. Mingle connects members for one-to-one audio calls.<br>JavaScript, WebRTC, Cloudflare Workers, D1, Durable Objects, Vercel.</p><p><a href="https://tidderly.vercel.app/">Landing page</a></p></div>
+<div class="cv-item"><p class="cv-item-title">Dara Duniya Telecom</p><p class="cv-item-meta">Completed for Android</p><p>Daily and weekly reports combine SIM sales, registrations, swaps, POS transactions and expenses.<br>React Native, Expo, JavaScript, TypeScript, Cloudflare Workers, D1.</p><p><a href="https://dara-telecom.vercel.app/">View app demo</a></p></div>
+<div class="cv-item"><p class="cv-item-title">VoteNaija Help Center</p><p class="cv-item-meta">WordPress development</p><p>Built a responsive help center for organizers and voters.<br>WordPress, Elementor, HTML, CSS.</p><p><a href="https://votenaija.com.ng/">View live project</a></p></div>
+</div>
+<div class="cv-block"><h4>03 / Development tools</h4>
+<div class="cv-stack-group"><strong>Development &amp; design</strong><p>VS Code, Git, GitHub, npm, npx, Chrome DevTools, Figma, Tesseract.js</p></div>
+<div class="cv-stack-group"><strong>Engineering practices</strong><p>System design, responsive design, Agile, Scrum</p></div>
+</div>
 </div>
 <div>
 <div class="cv-block"><h4>04 / Education</h4>
@@ -1715,12 +1718,18 @@
 <p class="cv-item-title" style="margin-top:14px">Leadership</p>
 <p><strong>President, Faculty of Computing</strong><br/>August 2025 – August 2026</p>
 </div>
-<div class="cv-block"><h4>05 / Technical Skills</h4>
-<div class="cv-stack-group"><strong>Languages &amp; fundamentals</strong><p>HTML, CSS, JavaScript, TypeScript, PHP, Python, SQL, MySQL</p></div>
-<div class="cv-stack-group"><strong>Frameworks &amp; platforms</strong><p>React, React Native, Expo, Node.js, WordPress, Vite, Three.js, React Three Fiber, Zustand, Tesseract.js, Cloudflare Workers, Cloudflare D1</p></div>
-<div class="cv-stack-group"><strong>WordPress development</strong><p>Theme Customization, Plugin Configuration, Elementor</p></div>
-<div class="cv-stack-group"><strong>Practices &amp; tools</strong><p>Git, Responsive Design, Custom Web Development, WordPress Development</p></div>
-<div class="cv-stack-group"><strong>AI-assisted development · 2 years</strong><p>ChatGPT, Claude &amp; Gemini — coding</p></div>
+<div class="cv-block"><h4>05 / Technical skills</h4>
+<div class="cv-stack-group"><strong>Languages &amp; markup</strong><p>HTML, CSS, JavaScript, TypeScript, PHP, Python, SQL</p></div>
+<div class="cv-stack-group"><strong>Frontend</strong><p>React, Next.js, Vite, Tailwind CSS, Bootstrap, Three.js, React Three Fiber, Zustand</p></div>
+<div class="cv-stack-group"><strong>Mobile</strong><p>React Native, Expo, Expo Go, EAS, Expo SecureStore</p></div>
+<div class="cv-stack-group"><strong>Backend &amp; APIs</strong><p>Node.js, Express.js, NestJS, REST APIs, GraphQL, authentication and authorization</p></div>
+<div class="cv-stack-group"><strong>Real-time</strong><p>WebSockets, WebRTC, Durable Objects</p></div>
+<div class="cv-stack-group"><strong>Databases &amp; storage</strong><p>MySQL, PostgreSQL, SQLite, MongoDB, Firebase, Supabase, Cloudflare D1, Cloudflare KV</p></div>
+<div class="cv-stack-group"><strong>WordPress</strong><p>Elementor, theme customization, plugin configuration</p></div>
+</div>
+<div class="cv-block"><h4>06 / Infrastructure &amp; delivery</h4>
+<div class="cv-stack-group"><strong>Cloud &amp; deployment</strong><p>AWS, Cloudflare Workers, Vercel, Docker, cPanel, SSH, Bash, CI/CD</p></div>
+<div class="cv-stack-group"><strong>Testing &amp; monitoring</strong><p>React Native Testing Library, Firebase Crashlytics</p></div>
 </div>
 </div>
 </div>
@@ -1736,7 +1745,7 @@
         © <span id="year">2026</span> <strong>Aliyu Usman</strong>.
       </p>
 <nav aria-label="Footer social links" class="footer-socials">
-<a href="https://wa.me/+2349061677114" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+<a href="https://wa.me/2349061677114" rel="noopener noreferrer" target="_blank">WhatsApp</a>
 <a href="mailto:aliyuusman4109@gmail.com">Email</a>
 <a href="https://github.com/itzhaydar" rel="noopener noreferrer" target="_blank">GitHub</a>
 <a href="https://linkedin.com/in/itzhaydar" rel="noopener noreferrer" target="_blank">LinkedIn</a>
